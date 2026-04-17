@@ -1387,3 +1387,5 @@ mensagem_status.pack(fill="x", padx=18, pady=(0, 8))
 
 aplicar_filtro_tabela()
 root.mainloop()
+
+
